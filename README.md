@@ -1,14 +1,39 @@
-# AniMate
+<p align="center">
+  <img src="app_logo.png" alt="AniMate Logo" width="120" />
+</p>
 
-A feature-rich, native Android drawing and illustration app built with a modern ibis Paint-inspired floating UI. Designed for artists, hobbyists, and animators who want a smooth, professional drawing experience on mobile.
+<h1 align="center">AniMate</h1>
+
+<p align="center">
+  A powerful Android drawing and illustration app with a modern ibis Paint-inspired floating UI.<br/>
+  Built natively in Java with a high-performance C++ brush engine.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ZENINXOP/Animate/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License" />
+  </a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-brightgreen.svg" alt="Min SDK" />
+  <img src="https://img.shields.io/badge/Java-Native-orange.svg" alt="Language" />
+</p>
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/brush_browser.png" alt="Brush Browser" width="250" />
+  &nbsp;&nbsp;
+  <img src="screenshots/layer_panel.png" alt="Layer Panel" width="250" />
+  &nbsp;&nbsp;
+  <img src="screenshots/canvas_ui.png" alt="Canvas UI" width="250" />
+</p>
 
 ---
 
 ## About
 
-AniMate is a full-featured digital art application built entirely in Java with a C++ native brush engine for high-performance stroke rendering. The UI follows a clean, translucent floating-panel design language — pill-shaped toolbars, animated card menus, and a modern dark theme that keeps focus on the canvas.
-
-Whether you're sketching, inking, coloring, or building frame-by-frame animations, AniMate provides the tools you need without the clutter.
+AniMate is a full-featured digital art application designed for artists, hobbyists, and animators. It provides a smooth, professional drawing experience on Android with a clean translucent floating-panel design — pill-shaped toolbars, animated card menus, and a modern dark theme that keeps focus on the canvas.
 
 ---
 
@@ -20,7 +45,7 @@ Whether you're sketching, inking, coloring, or building frame-by-frame animation
 - **Pressure Simulation** — Velocity-based size and opacity variation for natural strokes
 - **Stroke Stabilizer** — Real-time smoothing for clean, controlled lines
 - **Eraser Tool** — Full brush engine support with size and flow control
-- **Fill Tool** — Bucket fill with tolerance, reference layer support, and multiple algorithms
+- **Fill Tool** — Bucket fill with tolerance and reference layer support
 - **Text Tool** — Place and style text on canvas with transform controls
 - **Shape Tool** — Draw rectangles, circles, lines, and custom shapes
 - **Eyedropper** — Sample color from canvas with precision
@@ -89,7 +114,7 @@ Whether you're sketching, inking, coloring, or building frame-by-frame animation
 ## Project Structure
 
 ```
-AniMate/
+Animate/
 ├── app/src/main/
 │   ├── java/com/animate/
 │   │   ├── engine/          # Core drawing engine
@@ -124,7 +149,7 @@ AniMate/
 
 ```bash
 git clone https://github.com/ZENINXOP/Animate.git
-cd AniMate
+cd Animate
 ```
 
 Open in Android Studio → Sync Gradle → Run on device or emulator.
