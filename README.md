@@ -22,11 +22,9 @@
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/brush_browser.png" alt="Brush Browser" width="250" />
+  <img src="screenshots/photo_2026-06-30_02-30-37.jpg" alt="Brush Browser" width="250" />
   &nbsp;&nbsp;
-  <img src="screenshots/layer_panel.png" alt="Layer Panel" width="250" />
-  &nbsp;&nbsp;
-  <img src="screenshots/canvas_ui.png" alt="Canvas UI" width="250" />
+  <img src="screenshots/photo_2026-06-30_02-30-38.jpg" alt="Layer Panel" width="250" />
 </p>
 
 ---
