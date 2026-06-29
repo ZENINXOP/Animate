@@ -123,7 +123,7 @@ AniMate/
 ### Build & Run
 
 ```bash
-git clone https://github.com/ZENIN/AniMate.git
+git clone https://github.com/ZENINXOP/Animate.git
 cd AniMate
 ```
 
