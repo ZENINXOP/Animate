@@ -1,0 +1,9 @@
+{
+  "name": "Ink Pen",
+  "category": "Pen",
+  "size": 3,
+  "opacity": 1.0,
+  "flow": 1.0,
+  "hardness": 0.95,
+  "spacing": 0.02
+}

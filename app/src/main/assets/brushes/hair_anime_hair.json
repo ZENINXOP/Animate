@@ -1,0 +1,12 @@
+{
+  "name": "Anime Hair",
+  "category": "Hair",
+  "size": 18,
+  "opacity": 0.85,
+  "flow": 0.8,
+  "hardness": 0.6,
+  "spacing": 0.04,
+  "texture": "bristle.png",
+  "textureOpacity": 0.3,
+  "textureScale": 1.0
+}

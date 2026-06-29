@@ -1,0 +1,13 @@
+{
+  "name": "Fude Ink",
+  "category": "Ink",
+  "size": 22,
+  "opacity": 0.85,
+  "flow": 0.8,
+  "hardness": 0.5,
+  "spacing": 0.05,
+  "randomSize": 0.08,
+  "texture": "ink_blot.png",
+  "textureOpacity": 0.35,
+  "textureScale": 1.2
+}

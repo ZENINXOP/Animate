@@ -1,0 +1,15 @@
+{
+  "name": "Curly Hair",
+  "category": "Hair",
+  "size": 16,
+  "opacity": 0.75,
+  "flow": 0.55,
+  "hardness": 0.35,
+  "spacing": 0.08,
+  "scatter": 0.08,
+  "rotation": 30,
+  "randomSize": 0.15,
+  "texture": "bristle.png",
+  "textureOpacity": 0.45,
+  "textureScale": 1.3
+}

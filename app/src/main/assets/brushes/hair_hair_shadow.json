@@ -1,0 +1,13 @@
+{
+  "name": "Hair Shadow",
+  "category": "Hair",
+  "size": 25,
+  "opacity": 0.5,
+  "flow": 0.4,
+  "hardness": 0.2,
+  "spacing": 0.07,
+  "wetness": 0.2,
+  "texture": "bristle.png",
+  "textureOpacity": 0.35,
+  "textureScale": 1.1
+}

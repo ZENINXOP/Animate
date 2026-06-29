@@ -1,0 +1,13 @@
+{
+  "name": "Cross Hatch",
+  "category": "Pattern",
+  "size": 14,
+  "opacity": 0.75,
+  "flow": 0.65,
+  "hardness": 0.7,
+  "spacing": 0.15,
+  "angle": 45,
+  "texture": "crosshatch.png",
+  "textureOpacity": 0.6,
+  "textureScale": 1.0
+}

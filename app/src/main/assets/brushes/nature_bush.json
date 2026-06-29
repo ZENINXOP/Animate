@@ -1,0 +1,15 @@
+{
+  "name": "Bush",
+  "category": "Nature",
+  "size": 25,
+  "opacity": 0.7,
+  "flow": 0.6,
+  "hardness": 0.3,
+  "spacing": 0.12,
+  "scatter": 0.25,
+  "randomSize": 0.35,
+  "randomOpacity": 0.35,
+  "texture": "sponge.png",
+  "textureOpacity": 0.55,
+  "textureScale": 1.3
+}

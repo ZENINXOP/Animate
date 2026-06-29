@@ -1,0 +1,12 @@
+{
+  "name": "Hair Highlight",
+  "category": "Hair",
+  "size": 14,
+  "opacity": 0.6,
+  "flow": 0.5,
+  "hardness": 0.4,
+  "spacing": 0.05,
+  "texture": "bristle.png",
+  "textureOpacity": 0.3,
+  "textureScale": 1.0
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Dry Ink",
+  "category": "Ink",
+  "size": 20,
+  "opacity": 0.75,
+  "flow": 0.6,
+  "hardness": 0.5,
+  "spacing": 0.1,
+  "scatter": 0.06,
+  "randomOpacity": 0.3,
+  "texture": "paper_tooth.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.3
+}

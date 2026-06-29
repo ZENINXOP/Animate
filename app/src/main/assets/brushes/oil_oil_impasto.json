@@ -1,0 +1,14 @@
+{
+  "name": "Oil Impasto",
+  "category": "Oil",
+  "size": 28,
+  "opacity": 0.95,
+  "flow": 0.9,
+  "hardness": 0.7,
+  "spacing": 0.07,
+  "scatter": 0.03,
+  "randomSize": 0.1,
+  "texture": "canvas_weave.png",
+  "textureOpacity": 0.45,
+  "textureScale": 1.2
+}

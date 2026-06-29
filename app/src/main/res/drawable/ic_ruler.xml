@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Ruler: diagonal ruler with tick marks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M21.71,20.29l-1.42,-1.42L19,19.17l-2,-2 -1.41,1.41 2,2 -4.29,4.29 -1.41,1.41L9,19.83l-2.29,2.29 -1.42,-1.42L12,14.17l4.29,4.29 -1.41,1.41 -2.01,-2.01 -1.41,1.41 3,3L20.17,18.5l2.01,2.01 1.41,1.41 0.12,-0.63z" />
+</vector>

@@ -1,0 +1,13 @@
+{
+  "name": "Neon Airbrush",
+  "category": "Airbrush",
+  "size": 55,
+  "opacity": 0.5,
+  "flow": 0.4,
+  "hardness": 0.0,
+  "spacing": 0.03,
+  "scatter": 0.35,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.05,
+  "textureScale": 1.0
+}

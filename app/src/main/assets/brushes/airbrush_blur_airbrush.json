@@ -1,0 +1,13 @@
+{
+  "name": "Blur Airbrush",
+  "category": "Airbrush",
+  "size": 45,
+  "opacity": 0.25,
+  "flow": 0.15,
+  "hardness": 0.0,
+  "spacing": 0.04,
+  "scatter": 0.35,
+  "texture": "noise_soft.png",
+  "textureOpacity": 0.15,
+  "textureScale": 1.0
+}

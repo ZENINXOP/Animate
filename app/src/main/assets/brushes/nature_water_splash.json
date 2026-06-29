@@ -1,0 +1,16 @@
+{
+  "name": "Water Splash",
+  "category": "Nature",
+  "size": 30,
+  "opacity": 0.6,
+  "flow": 0.5,
+  "hardness": 0.1,
+  "spacing": 0.08,
+  "scatter": 0.2,
+  "randomSize": 0.3,
+  "randomOpacity": 0.35,
+  "wetness": 0.7,
+  "texture": "watercolor_grain.png",
+  "textureOpacity": 0.4,
+  "textureScale": 1.0
+}

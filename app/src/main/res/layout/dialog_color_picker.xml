@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Header: Title and Color Preview boxes -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Color"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Double Color Preview Box -->
+        <LinearLayout
+            android:layout_width="72dp"
+            android:layout_height="28dp"
+            android:orientation="horizontal"
+            android:background="#33FFFFFF"
+            android:padding="2dp">
+            <View
+                android:id="@+id/viewColorPreviewPrev"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#000000" />
+            <View
+                android:id="@+id/viewColorPreviewNew"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#000000" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#22FFFFFF"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Content Container -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- TAB 1: Palette Layout -->
+        <LinearLayout
+            android:id="@+id/layoutPaletteTab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="∨ Palette"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Grid of swatches -->
+            <GridLayout
+                android:id="@+id/gridSwatches"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:columnCount="4"
+                android:alignmentMode="alignBounds"
+                android:useDefaultMargins="true"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Checkerboard dragging area placeholder -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- TAB 2: RGB Layout -->
+        <LinearLayout
+            android:id="@+id/layoutRgbTab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <!-- Red -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+                <TextView
+                    android:layout_width="24dp"
+                    android:layout_height="wrap_content"
+                    android:text="R"
+                    android:textColor="#FF4444"
+                    android:textStyle="bold" />
+                <SeekBar
+                    android:id="@+id/sbRed"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="255" />
+                <TextView
+                    android:id="@+id/tvRedValue"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#FFFFFF"
+                    android:gravity="end" />
+            </LinearLayout>
+
+            <!-- Green -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+                <TextView
+                    android:layout_width="24dp"
+                    android:layout_height="wrap_content"
+                    android:text="G"
+                    android:textColor="#44FF44"
+                    android:textStyle="bold" />
+                <SeekBar
+                    android:id="@+id/sbGreen"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="255" />
+                <TextView
+                    android:id="@+id/tvGreenValue"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#FFFFFF"
+                    android:gravity="end" />
+            </LinearLayout>
+
+            <!-- Blue -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+                <TextView
+                    android:layout_width="24dp"
+                    android:layout_height="wrap_content"
+                    android:text="B"
+                    android:textColor="#4444FF"
+                    android:textStyle="bold" />
+                <SeekBar
+                    android:id="@+id/sbBlue"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="255" />
+                <TextView
+                    android:id="@+id/tvBlueValue"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#FFFFFF"
+                    android:gravity="end" />
+            </LinearLayout>
+
+            <!-- Hex input row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HEX"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp" />
+                <EditText
+                    android:id="@+id/etHexCode"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:textColor="#FFFFFF"
+                    android:background="#22FFFFFF"
+                    android:padding="6dp"
+                    android:hint="#000000"
+                    android:textColorHint="#66FFFFFF"
+                    android:inputType="textCapCharacters"
+                    android:maxLength="7"
+                    android:textSize="14sp" />
+                <ImageButton
+                    android:id="@+id/btnEyedropper"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="12dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@android:drawable/ic_menu_compass"
+                    android:tint="#FFFFFF"
+                    app:tint="#FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- TAB 3: HSB Layout -->
+        <LinearLayout
+            android:id="@+id/layoutHsbTab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone">
+
+            <com.animate.ui.HsvColorWheelView
+                android:id="@+id/colorWheel"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+
+            <SeekBar
+                android:id="@+id/sbBrightness"
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:max="100"
+                android:progress="100"
+                android:rotation="270"
+                android:progressTint="#2196F3"
+                android:thumb="@drawable/baseline_circle_24"
+                android:thumbTint="#FFFFFF"
+                android:progressBackgroundTint="#444444"
+                android:splitTrack="false"
+                android:maxHeight="4dp"
+                android:minHeight="4dp" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- Opacity Seekbar Slider (Screenshot style: 100% (-) [==] (+)) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvColorOpacityVal"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:gravity="center" />
+
+        <ImageButton
+            android:id="@+id/btnColorOpacityMinus"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_black_circle"
+            android:src="@drawable/ic_minus"
+            android:padding="6dp"
+            android:tint="#FFFFFF"
+            app:tint="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/sbColorOpacity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progress="100"
+            android:progressTint="#2196F3"
+            android:thumbTint="#FFFFFF" />
+
+        <ImageButton
+            android:id="@+id/btnColorOpacityPlus"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_black_circle"
+            android:src="@drawable/ic_add"
+            android:padding="6dp"
+            android:tint="#FFFFFF"
+            app:tint="#FFFFFF" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#22FFFFFF"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Bottom Tab Navigation Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal">
+
+        <!-- Palette Tab Button -->
+        <LinearLayout
+            android:id="@+id/tabPalette"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/ivTabPalette"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_grid"
+                android:tint="#2196F3"
+                app:tint="#2196F3" />
+            <TextView
+                android:id="@+id/tvTabPalette"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Palette"
+                android:textColor="#2196F3"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <!-- RGB Tab Button -->
+        <LinearLayout
+            android:id="@+id/tabRgb"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/ivTabRgb"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/baseline_circle_24"
+                android:tint="#FFFFFF"
+                app:tint="#FFFFFF" />
+            <TextView
+                android:id="@+id/tvTabRgb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RGB"
+                android:textColor="#FFFFFF"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <!-- HSB Tab Button -->
+        <LinearLayout
+            android:id="@+id/tabHsb"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/ivTabHsb"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@android:drawable/ic_menu_compass"
+                android:tint="#FFFFFF"
+                app:tint="#FFFFFF" />
+            <TextView
+                android:id="@+id/tvTabHsb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HSB"
+                android:textColor="#FFFFFF"
+                android:textSize="9sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+{
+  "name": "Paper Texture",
+  "category": "Texture",
+  "size": 22,
+  "opacity": 0.65,
+  "flow": 0.55,
+  "hardness": 0.35,
+  "spacing": 0.1,
+  "scatter": 0.06,
+  "texture": "paper_tooth.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.2
+}

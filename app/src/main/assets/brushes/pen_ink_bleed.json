@@ -1,0 +1,10 @@
+{
+  "name": "Ink Bleed Pen",
+  "category": "Pen",
+  "size": 3,
+  "opacity": 0.85,
+  "flow": 0.75,
+  "hardness": 0.5,
+  "spacing": 0.04,
+  "wetness": 0.3
+}

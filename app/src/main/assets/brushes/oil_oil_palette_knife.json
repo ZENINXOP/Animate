@@ -1,0 +1,13 @@
+{
+  "name": "Oil Palette Knife",
+  "category": "Oil",
+  "size": 40,
+  "opacity": 0.85,
+  "flow": 0.8,
+  "hardness": 0.4,
+  "spacing": 0.06,
+  "angle": 60,
+  "texture": "canvas_weave.png",
+  "textureOpacity": 0.4,
+  "textureScale": 1.1
+}

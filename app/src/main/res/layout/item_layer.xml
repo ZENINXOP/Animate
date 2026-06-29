@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layerRow"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="4dp"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="2dp"
+    android:background="@drawable/bg_layer_item">
+
+    <!-- Active Indicator / Left bar -->
+    <View
+        android:id="@+id/viewActiveIndicator"
+        android:layout_width="3dp"
+        android:layout_height="36dp"
+        android:background="#4A90D9"
+        android:visibility="invisible"
+        android:layout_marginEnd="6dp" />
+
+    <!-- Layer Thumbnail -->
+    <FrameLayout
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/bg_layer_thumb">
+        <ImageView
+            android:id="@+id/ivLayerThumb"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="Layer thumbnail" />
+    </FrameLayout>
+
+    <!-- Layer Name + Info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvLayerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Layer 1"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:maxLines="1" />
+
+        <TextView
+            android:id="@+id/tvLayerInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="100%  Normal"
+            android:textSize="10sp"
+            android:textColor="#888888"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+
+    <!-- Visibility Toggle -->
+    <ImageButton
+        android:id="@+id/btnVisibility"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_visibility_small"
+        android:contentDescription="Toggle Visibility"
+        android:padding="4dp"
+        android:layout_marginEnd="2dp" />
+
+    <!-- Lock Toggle -->
+    <ImageButton
+        android:id="@+id/btnLock"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_lock_small"
+        android:contentDescription="Toggle Lock"
+        android:padding="4dp"
+        android:layout_marginEnd="2dp" />
+
+    <!-- Move Up -->
+    <ImageButton
+        android:id="@+id/btnMoveUp"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_move_up"
+        android:contentDescription="Move Layer Up"
+        android:padding="4dp"
+        android:layout_marginEnd="2dp" />
+
+    <!-- Move Down -->
+    <ImageButton
+        android:id="@+id/btnMoveDown"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_move_down"
+        android:contentDescription="Move Layer Down"
+        android:padding="4dp"
+        android:layout_marginEnd="2dp" />
+
+    <!-- Delete Button -->
+    <ImageButton
+        android:id="@+id/btnDelete"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_delete_layer"
+        android:contentDescription="Delete Layer"
+        android:padding="4dp" />
+
+</LinearLayout>

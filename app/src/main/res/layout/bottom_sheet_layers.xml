@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Layer"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnAddLayer"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_icon_circle"
+            android:src="@drawable/ic_add_layer"
+            android:contentDescription="Add Layer"
+            android:padding="6dp"
+            app:tint="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- Layer Preview Thumbnails -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <!-- Small thumbnail -->
+        <FrameLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_layer_thumbnail"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/ivLayerThumbSmall"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Layer preview small" />
+        </FrameLayout>
+
+        <!-- Large thumbnail -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_layer_thumbnail"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/ivLayerThumb"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Layer preview" />
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_checkerboard_small" />
+        </FrameLayout>
+
+        <!-- Action buttons column -->
+        <LinearLayout
+            android:layout_width="40dp"
+            android:layout_height="120dp"
+            android:layout_marginStart="4dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/btnInvertLayer"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_icon_circle"
+                android:src="@drawable/ic_invert"
+                android:contentDescription="Invert"
+                android:padding="6dp"
+                android:layout_margin="2dp"
+                app:tint="#FFFFFF" />
+
+            <ImageButton
+                android:id="@+id/btnMoveLayerUp"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_icon_circle"
+                android:src="@drawable/ic_move_up"
+                android:contentDescription="Move Up"
+                android:padding="6dp"
+                android:layout_margin="2dp"
+                app:tint="#AAAAAA" />
+
+            <ImageButton
+                android:id="@+id/btnMoveLayerDown"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_icon_circle"
+                android:src="@drawable/ic_move_down"
+                android:contentDescription="Move Down"
+                android:padding="6dp"
+                android:layout_margin="2dp"
+                app:tint="#AAAAAA" />
+
+            <ImageButton
+                android:id="@+id/btnDeleteLayer"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_icon_circle"
+                android:src="@drawable/ic_trash"
+                android:contentDescription="Delete Layer"
+                android:padding="6dp"
+                android:layout_margin="2dp"
+                app:tint="#FF6B6B" />
+
+            <ImageButton
+                android:id="@+id/btnLayerFX"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_icon_circle"
+                android:src="@drawable/ic_blend_mode"
+                android:contentDescription="Layer FX"
+                android:padding="6dp"
+                android:layout_margin="2dp"
+                app:tint="#FFFFFF" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Layer List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLayers"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:scrollbars="vertical"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#33FFFFFF"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Blend Mode Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <ImageButton
+            android:id="@+id/btnClipMask"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/bg_icon_circle"
+            android:src="@drawable/ic_scissors"
+            android:contentDescription="Clip Mask"
+            android:padding="4dp"
+            app:tint="#AAAAAA" />
+
+        <ImageButton
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_icon_circle"
+            android:src="@drawable/ic_merge_layers"
+            android:contentDescription="Merge Down"
+            android:padding="4dp"
+            app:tint="#AAAAAA" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tvBlendMode"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:text="Normal"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/bg_blend_mode_spinner"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+    <!-- Layer Opacity Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvOpacityValue"
+            android:layout_width="36dp"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textColor="#AAAAAA"
+            android:textSize="11sp"
+            android:gravity="end" />
+
+        <ImageButton
+            android:id="@+id/btnOpacityMinus"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_icon_circle_dark"
+            android:src="@drawable/ic_minus"
+            android:padding="4dp"
+            app:tint="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/sbLayerOpacity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:max="100"
+            android:progress="100"
+            android:progressTint="#4A90D9"
+            android:thumbTint="#FFFFFF"
+            android:splitTrack="false"
+            android:maxHeight="3dp"
+            android:minHeight="3dp" />
+
+        <ImageButton
+            android:id="@+id/btnOpacityPlus"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@drawable/bg_icon_circle_dark"
+            android:src="@drawable/ic_plus"
+            android:padding="4dp"
+            app:tint="#FFFFFF" />
+
+    </LinearLayout>
+
+</LinearLayout>

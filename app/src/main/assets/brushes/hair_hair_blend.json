@@ -1,0 +1,13 @@
+{
+  "name": "Hair Blend",
+  "category": "Hair",
+  "size": 30,
+  "opacity": 0.4,
+  "flow": 0.3,
+  "hardness": 0.15,
+  "spacing": 0.05,
+  "wetness": 0.4,
+  "texture": "bristle.png",
+  "textureOpacity": 0.25,
+  "textureScale": 1.0
+}

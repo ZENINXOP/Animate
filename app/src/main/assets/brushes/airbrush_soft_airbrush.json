@@ -1,0 +1,13 @@
+{
+  "name": "Soft Airbrush",
+  "category": "Airbrush",
+  "size": 60,
+  "opacity": 0.3,
+  "flow": 0.2,
+  "hardness": 0.0,
+  "spacing": 0.03,
+  "scatter": 0.3,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.2,
+  "textureScale": 1.0
+}

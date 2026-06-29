@@ -1,0 +1,12 @@
+{
+  "name": "Round Brush",
+  "category": "Paint",
+  "size": 30,
+  "opacity": 0.9,
+  "flow": 0.8,
+  "hardness": 0.7,
+  "spacing": 0.05,
+  "texture": "canvas_weave.png",
+  "textureOpacity": 0.25,
+  "textureScale": 1.0
+}

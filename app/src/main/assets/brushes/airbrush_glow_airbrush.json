@@ -1,0 +1,13 @@
+{
+  "name": "Glow Airbrush",
+  "category": "Airbrush",
+  "size": 50,
+  "opacity": 0.4,
+  "flow": 0.3,
+  "hardness": 0.0,
+  "spacing": 0.03,
+  "scatter": 0.4,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.1,
+  "textureScale": 1.0
+}

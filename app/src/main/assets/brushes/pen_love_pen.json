@@ -1,0 +1,9 @@
+{
+  "name": "Love Pen",
+  "category": "Pen",
+  "size": 3,
+  "opacity": 1.0,
+  "flow": 0.9,
+  "hardness": 0.9,
+  "spacing": 0.02
+}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1A1A1A">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tolerance"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+        <SeekBar
+            android:id="@+id/sbFillTolerance"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progressTint="#2196F3"
+            android:thumb="@drawable/baseline_circle_24"
+            android:thumbTint="#FFFFFF"
+            android:progressBackgroundTint="#444444"
+            android:splitTrack="false"
+            android:maxHeight="4dp"
+            android:minHeight="4dp" />
+        <TextView
+            android:id="@+id/tvFillToleranceVal"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:gravity="end"
+            android:text="20%" />
+    </LinearLayout>
+
+    <CheckBox
+        android:id="@+id/cbFillContiguous"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contiguous (Flood fill)"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/cbFillWholeLayer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fill Whole Layer"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

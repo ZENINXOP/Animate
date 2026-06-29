@@ -1,0 +1,14 @@
+{
+  "name": "Graphite Pencil",
+  "category": "Pencil",
+  "size": 18,
+  "opacity": 0.82,
+  "flow": 0.48,
+  "hardness": 0.55,
+  "spacing": 0.09,
+  "randomSize": 0.08,
+  "randomOpacity": 0.12,
+  "texture": "paper_tooth.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.1
+}

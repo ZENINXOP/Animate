@@ -1,0 +1,14 @@
+{
+  "name": "Grass Hair",
+  "category": "Hair",
+  "size": 14,
+  "opacity": 0.7,
+  "flow": 0.6,
+  "hardness": 0.3,
+  "spacing": 0.08,
+  "scatter": 0.08,
+  "angle": 80,
+  "texture": "bristle.png",
+  "textureOpacity": 0.35,
+  "textureScale": 1.1
+}

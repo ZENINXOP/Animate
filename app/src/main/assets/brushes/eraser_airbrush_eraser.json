@@ -1,0 +1,11 @@
+{
+  "name": "Airbrush Eraser",
+  "category": "Eraser",
+  "size": 50,
+  "opacity": 0.7,
+  "flow": 0.6,
+  "hardness": 0.0,
+  "spacing": 0.03,
+  "scatter": 0.3,
+  "eraser": true
+}

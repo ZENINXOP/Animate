@@ -1,0 +1,13 @@
+{
+  "name": "G Pen",
+  "category": "Pen",
+  "size": 16,
+  "opacity": 0.95,
+  "flow": 0.9,
+  "hardness": 0.85,
+  "spacing": 0.03,
+  "randomSize": 0.05,
+  "texture": "ink_blot.png",
+  "textureOpacity": 0.25,
+  "textureScale": 1.0
+}

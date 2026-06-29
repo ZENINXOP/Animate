@@ -1,0 +1,14 @@
+{
+  "name": "Texture Eraser",
+  "category": "Eraser",
+  "size": 35,
+  "opacity": 0.9,
+  "flow": 0.8,
+  "hardness": 0.4,
+  "spacing": 0.08,
+  "scatter": 0.1,
+  "eraser": true,
+  "texture": "noise_grain.png",
+  "textureOpacity": 0.4,
+  "textureScale": 1.2
+}

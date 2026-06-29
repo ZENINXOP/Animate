@@ -1,0 +1,13 @@
+{
+  "name": "Bleed Pen",
+  "category": "Pen",
+  "size": 16,
+  "opacity": 0.8,
+  "flow": 0.7,
+  "hardness": 0.4,
+  "spacing": 0.05,
+  "wetness": 0.3,
+  "texture": "ink_blot.png",
+  "textureOpacity": 0.4,
+  "textureScale": 1.2
+}

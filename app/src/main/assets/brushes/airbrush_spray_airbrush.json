@@ -1,0 +1,15 @@
+{
+  "name": "Spray Airbrush",
+  "category": "Airbrush",
+  "size": 50,
+  "opacity": 0.4,
+  "flow": 0.3,
+  "hardness": 0.0,
+  "spacing": 0.02,
+  "scatter": 0.5,
+  "randomSize": 0.3,
+  "randomOpacity": 0.4,
+  "texture": "splatter.png",
+  "textureOpacity": 0.3,
+  "textureScale": 1.0
+}

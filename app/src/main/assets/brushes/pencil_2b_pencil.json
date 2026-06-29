@@ -1,0 +1,14 @@
+{
+  "name": "2B Pencil",
+  "category": "Pencil",
+  "size": 18,
+  "opacity": 0.85,
+  "flow": 0.5,
+  "hardness": 0.45,
+  "spacing": 0.08,
+  "randomSize": 0.1,
+  "randomOpacity": 0.15,
+  "texture": "paper_tooth.png",
+  "textureOpacity": 0.55,
+  "textureScale": 1.2
+}

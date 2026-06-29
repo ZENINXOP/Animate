@@ -1,0 +1,12 @@
+{
+  "name": "Canvas Brush",
+  "category": "Paint",
+  "size": 35,
+  "opacity": 0.85,
+  "flow": 0.8,
+  "hardness": 0.5,
+  "spacing": 0.07,
+  "texture": "canvas_weave.png",
+  "textureOpacity": 0.45,
+  "textureScale": 1.0
+}

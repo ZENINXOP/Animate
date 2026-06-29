@@ -1,0 +1,12 @@
+{
+  "name": "Neon Marker",
+  "category": "Marker",
+  "size": 25,
+  "opacity": 0.85,
+  "flow": 0.8,
+  "hardness": 0.7,
+  "spacing": 0.04,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.15,
+  "textureScale": 1.0
+}

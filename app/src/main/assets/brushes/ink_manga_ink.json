@@ -1,0 +1,12 @@
+{
+  "name": "Manga Ink",
+  "category": "Ink",
+  "size": 18,
+  "opacity": 0.95,
+  "flow": 0.9,
+  "hardness": 0.85,
+  "spacing": 0.03,
+  "texture": "ink_blot.png",
+  "textureOpacity": 0.25,
+  "textureScale": 1.0
+}

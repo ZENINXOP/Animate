@@ -1,0 +1,14 @@
+{
+  "name": "Stipple Texture",
+  "category": "Texture",
+  "size": 15,
+  "opacity": 0.7,
+  "flow": 0.6,
+  "hardness": 0.5,
+  "spacing": 0.14,
+  "scatter": 0.12,
+  "randomSize": 0.15,
+  "texture": "stipple.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.0
+}

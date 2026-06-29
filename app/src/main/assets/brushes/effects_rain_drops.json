@@ -1,0 +1,15 @@
+{
+  "name": "Rain Drops",
+  "category": "Effects",
+  "size": 6,
+  "opacity": 0.6,
+  "flow": 0.5,
+  "hardness": 0.8,
+  "spacing": 0.25,
+  "scatter": 0.3,
+  "angle": 15,
+  "randomSize": 0.2,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.3,
+  "textureScale": 1.0
+}

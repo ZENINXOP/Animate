@@ -1,0 +1,12 @@
+{
+  "name": "Dip Pen Ink",
+  "category": "Ink",
+  "size": 14,
+  "opacity": 0.95,
+  "flow": 0.9,
+  "hardness": 0.8,
+  "spacing": 0.03,
+  "texture": "ink_blot.png",
+  "textureOpacity": 0.25,
+  "textureScale": 1.0
+}

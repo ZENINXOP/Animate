@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="150dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:useDefaultMargins="true"
+        android:layout_gravity="center_horizontal">
+
+        <LinearLayout
+            android:id="@+id/toolTransform"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconTransform"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_transform"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Transform"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolSelect"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconSelect"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_selection"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lasso"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolBrush"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconBrush"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_brush"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Brush"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolEraser"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconEraser"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_eraser"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eraser"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolSymmetry"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconSymmetry"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_symmetry"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Symmetry"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolRuler"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconRuler"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_ruler"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ruler"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolShape"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconShape"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_shapes"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Shapes"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolFill"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconFill"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_bucket"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bucket"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolText"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconText"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_text"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Text"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolEyedropper"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconEyedropper"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_eyedropper"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dropper"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolCanvasView"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconCanvasView"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_canvas_view"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Display"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/toolGrid"
+            android:layout_width="64dp"
+            android:layout_height="58dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_tool_item"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:id="@+id/iconGrid"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_grid"
+                app:tint="#AAAAAA" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grid"
+                android:textColor="#AAAAAA"
+                android:textSize="8sp"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+    </GridLayout>
+</LinearLayout>

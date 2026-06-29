@@ -1,0 +1,12 @@
+{
+  "name": "Felt Tip Marker",
+  "category": "Marker",
+  "size": 18,
+  "opacity": 0.8,
+  "flow": 0.75,
+  "hardness": 0.65,
+  "spacing": 0.05,
+  "texture": "sponge.png",
+  "textureOpacity": 0.25,
+  "textureScale": 1.0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Technical Ink",
+  "category": "Ink",
+  "size": 8,
+  "opacity": 0.95,
+  "flow": 0.95,
+  "hardness": 0.9,
+  "spacing": 0.02,
+  "texture": "noise_grain.png",
+  "textureOpacity": 0.15,
+  "textureScale": 1.0
+}

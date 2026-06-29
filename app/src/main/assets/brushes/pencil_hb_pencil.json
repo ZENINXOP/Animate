@@ -1,0 +1,14 @@
+{
+  "name": "HB Pencil",
+  "category": "Pencil",
+  "size": 15,
+  "opacity": 0.8,
+  "flow": 0.4,
+  "hardness": 0.5,
+  "spacing": 0.1,
+  "randomSize": 0.05,
+  "randomOpacity": 0.1,
+  "texture": "paper_tooth.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.2
+}

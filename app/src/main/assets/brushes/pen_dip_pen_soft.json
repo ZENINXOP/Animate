@@ -1,0 +1,12 @@
+{
+  "name": "Dip Pen Soft",
+  "category": "Pen",
+  "size": 14,
+  "opacity": 0.9,
+  "flow": 0.85,
+  "hardness": 0.7,
+  "spacing": 0.04,
+  "texture": "ink_blot.png",
+  "textureOpacity": 0.3,
+  "textureScale": 1.1
+}

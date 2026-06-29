@@ -1,0 +1,13 @@
+{
+  "name": "Glow",
+  "category": "Effects",
+  "size": 40,
+  "opacity": 0.4,
+  "flow": 0.3,
+  "hardness": 0.0,
+  "spacing": 0.04,
+  "scatter": 0.3,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.1,
+  "textureScale": 1.0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Pixel Eraser",
+  "category": "Eraser",
+  "size": 8,
+  "opacity": 1.0,
+  "flow": 1.0,
+  "hardness": 1.0,
+  "spacing": 0.02,
+  "eraser": true
+}

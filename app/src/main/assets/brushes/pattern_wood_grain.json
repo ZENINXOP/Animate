@@ -1,0 +1,13 @@
+{
+  "name": "Wood Grain",
+  "category": "Pattern",
+  "size": 20,
+  "opacity": 0.7,
+  "flow": 0.6,
+  "hardness": 0.5,
+  "spacing": 0.12,
+  "rotation": 10,
+  "texture": "noise_grain.png",
+  "textureOpacity": 0.55,
+  "textureScale": 1.3
+}

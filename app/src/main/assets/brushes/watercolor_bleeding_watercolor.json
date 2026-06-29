@@ -1,0 +1,14 @@
+{
+  "name": "Bleeding Watercolor",
+  "category": "Watercolor",
+  "size": 32,
+  "opacity": 0.5,
+  "flow": 0.4,
+  "hardness": 0.1,
+  "spacing": 0.05,
+  "scatter": 0.05,
+  "wetness": 0.9,
+  "texture": "watercolor_grain.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.1
+}

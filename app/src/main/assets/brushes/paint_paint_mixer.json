@@ -1,0 +1,14 @@
+{
+  "name": "Paint Mixer",
+  "category": "Paint",
+  "size": 40,
+  "opacity": 0.5,
+  "flow": 0.4,
+  "hardness": 0.2,
+  "spacing": 0.04,
+  "scatter": 0.02,
+  "wetness": 0.8,
+  "texture": "sponge.png",
+  "textureOpacity": 0.3,
+  "textureScale": 1.0
+}

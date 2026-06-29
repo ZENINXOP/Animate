@@ -1,0 +1,16 @@
+{
+  "name": "Tree Leaves",
+  "category": "Nature",
+  "size": 20,
+  "opacity": 0.8,
+  "flow": 0.7,
+  "hardness": 0.4,
+  "spacing": 0.15,
+  "scatter": 0.2,
+  "rotation": 45,
+  "randomSize": 0.3,
+  "randomOpacity": 0.3,
+  "texture": "sponge.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.2
+}

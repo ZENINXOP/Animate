@@ -1,0 +1,16 @@
+{
+  "name": "Fire",
+  "category": "Effects",
+  "size": 20,
+  "opacity": 0.7,
+  "flow": 0.6,
+  "hardness": 0.1,
+  "spacing": 0.06,
+  "scatter": 0.1,
+  "randomSize": 0.3,
+  "randomOpacity": 0.3,
+  "wetness": 0.2,
+  "texture": "splatter.png",
+  "textureOpacity": 0.4,
+  "textureScale": 1.2
+}

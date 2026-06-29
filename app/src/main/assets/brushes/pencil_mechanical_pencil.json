@@ -1,0 +1,14 @@
+{
+  "name": "Mechanical Pencil",
+  "category": "Pencil",
+  "size": 8,
+  "opacity": 0.9,
+  "flow": 0.6,
+  "hardness": 0.8,
+  "spacing": 0.04,
+  "randomSize": 0.02,
+  "randomOpacity": 0.05,
+  "texture": "noise_grain.png",
+  "textureOpacity": 0.2,
+  "textureScale": 1.0
+}

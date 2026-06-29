@@ -1,0 +1,14 @@
+{
+  "name": "Dust Airbrush",
+  "category": "Airbrush",
+  "size": 45,
+  "opacity": 0.35,
+  "flow": 0.25,
+  "hardness": 0.0,
+  "spacing": 0.04,
+  "scatter": 0.4,
+  "randomSize": 0.2,
+  "texture": "noise_grain.png",
+  "textureOpacity": 0.25,
+  "textureScale": 1.0
+}

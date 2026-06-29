@@ -1,0 +1,10 @@
+{
+  "name": "Hard Eraser",
+  "category": "Eraser",
+  "size": 30,
+  "opacity": 1.0,
+  "flow": 1.0,
+  "hardness": 0.95,
+  "spacing": 0.03,
+  "eraser": true
+}

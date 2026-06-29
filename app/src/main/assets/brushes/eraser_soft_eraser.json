@@ -1,0 +1,10 @@
+{
+  "name": "Soft Eraser",
+  "category": "Eraser",
+  "size": 40,
+  "opacity": 1.0,
+  "flow": 1.0,
+  "hardness": 0.3,
+  "spacing": 0.04,
+  "eraser": true
+}

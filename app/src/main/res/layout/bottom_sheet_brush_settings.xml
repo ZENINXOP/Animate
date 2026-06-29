@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?attr/colorSurface">
+
+    <!-- Header Title -->
+    <TextView
+        android:id="@+id/tvBrushSettingsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Brush Settings"
+        android:textSize="20sp"
+        android:textColor="?attr/colorOnSurface"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Size Slider -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+        <TextView
+            android:layout_width="72dp"
+            android:layout_height="wrap_content"
+            android:text="Size"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+        <SeekBar
+            android:id="@+id/sbBrushSize"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="200"
+            android:progressTint="#2196F3"
+            android:thumb="@drawable/baseline_circle_24"
+            android:thumbTint="#FFFFFF"
+            android:progressBackgroundTint="#444444"
+            android:splitTrack="false"
+            android:maxHeight="4dp"
+            android:minHeight="4dp" />
+        <TextView
+            android:id="@+id/tvBrushSizeValue"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="20px"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurface"
+            android:gravity="end" />
+    </LinearLayout>
+
+    <!-- Opacity Slider -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+        <TextView
+            android:layout_width="72dp"
+            android:layout_height="wrap_content"
+            android:text="Opacity"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+        <SeekBar
+            android:id="@+id/sbBrushOpacity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progressTint="#2196F3"
+            android:thumb="@drawable/baseline_circle_24"
+            android:thumbTint="#FFFFFF"
+            android:progressBackgroundTint="#444444"
+            android:splitTrack="false"
+            android:maxHeight="4dp"
+            android:minHeight="4dp" />
+        <TextView
+            android:id="@+id/tvBrushOpacityValue"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurface"
+            android:gravity="end" />
+    </LinearLayout>
+
+    <!-- Flow Slider -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+        <TextView
+            android:layout_width="72dp"
+            android:layout_height="wrap_content"
+            android:text="Flow"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+        <SeekBar
+            android:id="@+id/sbBrushFlow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progressTint="#2196F3"
+            android:thumb="@drawable/baseline_circle_24"
+            android:thumbTint="#FFFFFF"
+            android:progressBackgroundTint="#444444"
+            android:splitTrack="false"
+            android:maxHeight="4dp"
+            android:minHeight="4dp" />
+        <TextView
+            android:id="@+id/tvBrushFlowValue"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurface"
+            android:gravity="end" />
+    </LinearLayout>
+
+    <!-- Hardness Slider -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+        <TextView
+            android:layout_width="72dp"
+            android:layout_height="wrap_content"
+            android:text="Hardness"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+        <SeekBar
+            android:id="@+id/sbBrushHardness"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progressTint="#2196F3"
+            android:thumb="@drawable/baseline_circle_24"
+            android:thumbTint="#FFFFFF"
+            android:progressBackgroundTint="#444444"
+            android:splitTrack="false"
+            android:maxHeight="4dp"
+            android:minHeight="4dp" />
+        <TextView
+            android:id="@+id/tvBrushHardnessValue"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurface"
+            android:gravity="end" />
+    </LinearLayout>
+
+    <!-- Spacing Slider -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+        <TextView
+            android:layout_width="72dp"
+            android:layout_height="wrap_content"
+            android:text="Spacing"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+        <SeekBar
+            android:id="@+id/sbBrushSpacing"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progressTint="#2196F3"
+            android:thumb="@drawable/baseline_circle_24"
+            android:thumbTint="#FFFFFF"
+            android:progressBackgroundTint="#444444"
+            android:splitTrack="false"
+            android:maxHeight="4dp"
+            android:minHeight="4dp" />
+        <TextView
+            android:id="@+id/tvBrushSpacingValue"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="5%"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurface"
+            android:gravity="end" />
+    </LinearLayout>
+
+    <!-- Preset Selection Section (Only visible for brush tool) -->
+    <LinearLayout
+        android:id="@+id/layoutBrushPresets"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Presets"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/layoutPresetsContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+
+        </HorizontalScrollView>
+
+    </LinearLayout>
+
+</LinearLayout>

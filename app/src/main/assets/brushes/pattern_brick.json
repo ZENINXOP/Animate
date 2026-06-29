@@ -1,0 +1,12 @@
+{
+  "name": "Brick",
+  "category": "Pattern",
+  "size": 22,
+  "opacity": 0.75,
+  "flow": 0.65,
+  "hardness": 0.6,
+  "spacing": 0.14,
+  "texture": "noise_grain.png",
+  "textureOpacity": 0.5,
+  "textureScale": 1.2
+}

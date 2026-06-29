@@ -1,0 +1,13 @@
+{
+  "name": "Fine Airbrush",
+  "category": "Airbrush",
+  "size": 30,
+  "opacity": 0.45,
+  "flow": 0.35,
+  "hardness": 0.05,
+  "spacing": 0.03,
+  "scatter": 0.1,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.1,
+  "textureScale": 1.0
+}

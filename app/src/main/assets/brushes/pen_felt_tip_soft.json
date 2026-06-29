@@ -1,0 +1,9 @@
+{
+  "name": "Felt Tip Pen (Soft)",
+  "category": "Pen",
+  "size": 8,
+  "opacity": 0.9,
+  "flow": 0.85,
+  "hardness": 0.5,
+  "spacing": 0.03
+}

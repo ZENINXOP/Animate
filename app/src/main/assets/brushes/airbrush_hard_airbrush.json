@@ -1,0 +1,13 @@
+{
+  "name": "Hard Airbrush",
+  "category": "Airbrush",
+  "size": 40,
+  "opacity": 0.5,
+  "flow": 0.4,
+  "hardness": 0.1,
+  "spacing": 0.03,
+  "scatter": 0.15,
+  "texture": "dots_random.png",
+  "textureOpacity": 0.15,
+  "textureScale": 1.0
+}
